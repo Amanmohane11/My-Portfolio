@@ -1,4 +1,4 @@
-import img from '../../assets/codolio.png'
+import img from '../../../public/codolio.png'
 
 
 const SkillsText = () => {

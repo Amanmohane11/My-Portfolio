@@ -1,6 +1,6 @@
 import AllSkills from "./AllSkills";
 import AllSkillsSM from "./AllSkillsSM";
-import SkillsText from "./SkillsText";
+import SkillsText from "./SkillsText.jsx";
 import { motion } from "framer-motion";
 import { fadeIn } from "../../framerMotion/variants";
 // import img from '../../assets/codolio.png'
