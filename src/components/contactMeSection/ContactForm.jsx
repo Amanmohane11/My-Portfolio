@@ -19,8 +19,8 @@ const ContactForm = () => {
   const sendEmail = (e) => {
     e.preventDefault();
     emailjs
-      .sendForm("service_ko3hmpt", "template_ahbmmqd", form.current, {
-        publicKey: "I6HAT5mUZH7WHabGE",
+      .sendForm("service_2hgiljc", "template_ffjw6ig", form.current, {
+        publicKey: "HaM4z8IMArQ9m14Z2",
       })
       .then(
         () => {
@@ -28,6 +28,7 @@ const ContactForm = () => {
           setName("");
           setMessage("");
           setSuccess("Message Sent Succesfully");
+          
         },
         (error) => {
           console.log("FAILED...", error.text);

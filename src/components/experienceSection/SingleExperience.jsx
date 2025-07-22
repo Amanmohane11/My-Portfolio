@@ -3,23 +3,27 @@ import { fadeIn } from "../../framerMotion/variants";
 
 const SingleExperience = ({ experience }) => {
   return (
-    <motion.div
-      variants={fadeIn("right", 0)}
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: false, amount: 0.7 }}
-      className="md:h-[350px] md:w-[240px] sm:h-auto sm:w-full border-2 border-orange border-dashed rounded-2xl mt-12 p-4"
-    >
-      <p className="font-bold text-cyan">{experience.job}</p>
-      <p className="text-orange">{experience.company}</p>
-      <p className="text-lightGrey">{experience.date}</p>
-      <ul className="list-disc mt-4 pl-4">
-        {experience.responsibilities.map((resp, index) => {
-          return <li key={index}>{resp}</li>;
-        })}
-      </ul>
-    </motion.div>
+    <div className="w-full max-w-4xl border border-darkGrey shadow-md rounded-xl px-6 py-4 flex flex-col gap-3 md:flex-row md:items-start md:justify-between transition duration-300 hover:shadow-lg bg-[#3d3333]">
+    {/* Left side: Job title and company */}
+    <div className="flex-1 items-center lg:mt-14 md:mt-16 ml-3 font-bold ">
+      <h3 className="text-4xl font-semibold text-cyan ">{experience.job}</h3>
+      <p className="text-2xl text-orange">{experience.company}</p>
+      <p className="text-xl text-lightGrey">{experience.date}</p>
+    </div>
+
+    {/* Right side: Responsibilities */}
+    <ul className="flex-1 mt-3 md:mt-0 list-disc list-outside pl-5 text-sm space-y-1">
+  {experience.responsibilities.map((item, index) => (
+    <li key={index} className={index % 2 === 0 ? "text-white" : "text-gray-400"}>
+      {item}
+    </li>
+  ))}
+</ul>
+  </div>
   );
 };
+
+
+
 
 export default SingleExperience;

@@ -1,64 +1,36 @@
 import SingleExperience from "./SingleExperience";
-import { FaArrowRightLong } from "react-icons/fa6";
 import { motion } from "framer-motion";
 import { fadeIn } from "../../framerMotion/variants";
 
 const experiences = [
   {
-    job: "Front-End Developer",
-    company: "Alex Apps",
-    date: "2022 - Present",
+    job: "Web Developer Intern",
+    company: "JSMINDIA Infosys Pvt. Ltd.",
+    date: "June 2024 – Dec 2024",
     responsibilities: [
-      "Implementing reusable components.",
-      "Participating in large scale application.",
-      "Working on the performance of web applications.",
-      "Generating new ideas for better user experience.",
-    ],
-  },
-  {
-    job: "Course Instructor",
-    company: "Nucamp",
-    date: "2023 - Present",
-    responsibilities: [
-      "Explaining and facilitating web development concepts.",
-      "Help students with their assignments and grade them weekly.",
-      "Provide support for students through their learning journey.",
-    ],
-  },
-  {
-    job: "Course Instructor",
-    company: "Sprints",
-    date: "2024 - Present",
-    responsibilities: [
-      "Teaching JavaScript, React and TailwindCSS.",
-      "Participating in preparing course materials.",
-      "Helping students through their way in learning web development technologies.",
+      "Worked on MERN stack to build scalable web applications.",
+      "Designed and implemented responsive UIs with React and Tailwind CSS.",
+      "Integrated RESTful APIs and handled backend development using Node.js and Express.",
+      "Used MongoDB for database management and performed CRUD operations.",
+      "Collaborated in an agile team environment and contributed to real-world project deployments.",
     ],
   },
 ];
 
 const AllExperiences = () => {
   return (
-    <div className="flex md:flex-row sm:flex-col items-center justify-between">
-      {experiences.map((experience, index) => {
-        return (
-          <>
-            <SingleExperience key={index} experience={experience} />
-            {index < 2 ? (
-              <motion.div
-                variants={fadeIn("right", 0)}
-                initial="hidden"
-                whileInView="show"
-                viewport={{ once: false, amount: 0.7 }}
-              >
-                <FaArrowRightLong className="text-6xl text-orange lg:block sm:hidden" />
-              </motion.div>
-            ) : (
-              ""
-            )}
-          </>
-        );
-      })}
+    <div className="w-full px-4 py-10 max-w-5xl mx-auto">
+      <motion.div
+        variants={fadeIn("up", 0.2)}
+        initial="hidden"
+        whileInView="show"
+        viewport={{ once: false, amount: 0.7 }}
+        className="flex flex-col items-center gap-10"
+      >
+        {experiences.map((experience, index) => (
+          <SingleExperience key={index} experience={experience} />
+        ))}
+      </motion.div>
     </div>
   );
 };

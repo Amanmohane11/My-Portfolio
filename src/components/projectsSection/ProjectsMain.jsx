@@ -5,33 +5,34 @@ import { fadeIn } from "../../framerMotion/variants";
 
 const projects = [
   {
-    name: "Vacation of Africa",
-    year: "Mar2022",
+    name: "PrimeVault",
+    year: "Nov 2024",
     align: "right",
-    image: "../../public/images/website-img-1.jpg",
-    link: "#",
+    image: "../../public/images/Screenshot 2025-07-14 031358.png",
+    link: "https://primevault.netlify.app",
   },
   {
-    name: "Moola App",
-    year: "Sept2022",
+    name: "Quick Basket",
+    year: "March 2025",
     align: "left",
-    image: "../../public/images/website-img-2.webp",
-    link: "#",
+    image: "../../public/images/grocery.png",
+    link: "https://quick-grocery-basket.vercel.app",
   },
   {
-    name: "Tourzania",
-    year: "Jan2023",
+    name: "Campus connect",
+    year: "July 2025",
     align: "right",
-    image: "../../public/images/website-img-3.jpg",
-    link: "#",
+    image: "../../public/images/website-img-4.png",
+    link: "https://github.com/Amanmohane11/Campus-Connect",
   },
   {
-    name: "Bank of Luck",
-    year: "May2024",
+    name: "Bag Shop",
+    year: " May 2025",
     align: "left",
-    image: "../../public/images/website-img-4.jpg",
-    link: "#",
+    image: "../../public/images/bagshop.png",
+    link: "https://github.com/Amanmohane11/BagShop_E-Commerce",
   },
+
 ];
 
 const ProjectsMain = () => {
@@ -54,6 +55,7 @@ const ProjectsMain = () => {
               year={project.year}
               align={project.align}
               image={project.image}
+              link={project.link}
             />
           );
         })}
