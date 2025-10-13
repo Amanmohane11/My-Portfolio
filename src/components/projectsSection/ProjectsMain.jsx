@@ -2,34 +2,37 @@ import ProjectsText from "./ProjectsText";
 import SingleProject from "./SingleProject";
 import { motion } from "framer-motion";
 import { fadeIn } from "../../framerMotion/variants";
-
+import prime from '../../../public/Screenshot 2025-07-14 031358.png'
+import basket from '../../../public/grocery.png'
+import campus from '../../../public/website-img-4.png'
+import bag from '../../../public/bagshop.png'
 const projects = [
   {
     name: "PrimeVault",
     year: "Nov 2024",
     align: "right",
-    image: "../../../public/Screenshot 2025-07-14 031358.png",
+    image: prime,
     link: "https://primevault.netlify.app",
   },
   {
     name: "Quick Basket",
     year: "March 2025",
     align: "left",
-    image: "../../../public/grocery.png",
+    image: basket,
     link: "https://quick-grocery-basket.vercel.app",
   },
   {
     name: "Campus connect",
     year: "July 2025",
     align: "right",
-    image: "../../../public/website-img-4.png",
+    image: campus,
     link: "https://github.com/Amanmohane11/Campus-Connect",
   },
   {
     name: "Bag Shop",
     year: " May 2025",
     align: "left",
-    image: "../../../public/bagshop.png",
+    image: bag,
     link: "https://github.com/Amanmohane11/BagShop_E-Commerce",
   },
 

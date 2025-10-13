@@ -1,6 +1,8 @@
+
+import resume from '../../../public/resume.pdf'
 const ContactText = () => {
   const handleViewResume = () => {
-    window.location.href = "/AQPortfolio/public/resume.pdf";
+    window.location.href = resume;
   };
   
 
@@ -17,7 +19,7 @@ const ContactText = () => {
       <div
         className="bg-cyan text-white px-6 py-3 rounded-full font-semibold hover:bg-cyan-700 transition-colors duration-300"
       >
-      <a href="/AQPortfolio/public/resume.pdf" download>Download Resume</a>
+      <a href={resume} download>Download Resume</a>
 
       </div>
       </div>
